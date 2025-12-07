@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+convnet_kernel_lab/__init__.py
+convnet_kernel_lab/condition.py
+convnet_kernel_lab/image_symmetry.py
+convnet_kernel_lab/kernels.py
+convnet_kernel_lab/symmetry.py
+convnet_kernel_lab.egg-info/PKG-INFO
+convnet_kernel_lab.egg-info/SOURCES.txt
+convnet_kernel_lab.egg-info/dependency_links.txt
+convnet_kernel_lab.egg-info/requires.txt
+convnet_kernel_lab.egg-info/top_level.txt
+tests/test_basic.py

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "convnet-kernel-lab"
+version = "0.1.0"
+description = "Tools for analysing CNN kernels: symmetry, condition numbers, reconditioning, and symmetry maps from images."
+authors = [
+  { name = "El Hassene Ouazir", email = "elhasseneozr17@gmail.com" },
+]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "numpy",
+  "pandas",
+  "matplotlib",
+  "Pillow",
+]
+
+[project.urls]
+Homepage = "https://github.com/Elhassene/convnet-kernel-lab"

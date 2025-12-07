@@ -1,0 +1,21 @@
+Metadata-Version: 2.4
+Name: convnet-kernel-lab
+Version: 0.1.0
+Summary: Tools for analysing CNN kernels: symmetry, condition numbers, reconditioning, and symmetry maps from images.
+Author-email: El Hassene Ouazir <elhasseneozr17@gmail.com>
+Project-URL: Homepage, https://github.com/Elhassene/convnet-kernel-lab
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: numpy
+Requires-Dist: pandas
+Requires-Dist: matplotlib
+Requires-Dist: Pillow
+
+# convnet-kernel-lab
+
+A small Python library with tools for analysing convolutional neural network kernels: symmetry scores, condition numbers, SVD-based reconditioning, and symmetry maps from images.
+
+## Installation
+
+```bash
+pip install git+https://github.com/Elhassene/convnet-kernel-lab.git
